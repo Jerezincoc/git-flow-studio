@@ -1,72 +1,90 @@
-🚀 Git Flow Studio
-<p align="center"> <strong>Interactive Git Command Documentation</strong><br/> A modern, structured and practical reference for everyday Git usage. </p> <p align="center"> <img src="https://img.shields.io/badge/React-18-blue?logo=react" /> <img src="https://img.shields.io/badge/TypeScript-5-blue?logo=typescript" /> <img src="https://img.shields.io/badge/Vite-Build-purple?logo=vite" /> <img src="https://img.shields.io/badge/Status-Active-success" /> <img src="https://img.shields.io/badge/License-MIT-green" /> </p>
-✨ About The Project
+# 🚀 Git Flow Studio
 
-Git Flow Studio is a modern, interactive Git documentation platform built to provide:
+**Interactive Git Command Documentation** — a modern, structured and practical reference for everyday Git usage.
 
-📘 Clear command explanations
+<p align="center">
+  <img src="https://img.shields.io/badge/React-18-blue?logo=react" />
+  <img src="https://img.shields.io/badge/TypeScript-5-blue?logo=typescript" />
+  <img src="https://img.shields.io/badge/Vite-Build-purple?logo=vite" />
+  <img src="https://img.shields.io/badge/Status-Active-success" />
+  <img src="https://img.shields.io/badge/License-MIT-green" />
+</p>
 
-🔎 Real-world usage examples
+🔗 **Live demo:** [git-flow-studio.vercel.app](https://git-flow-studio.vercel.app)
 
-🧠 Practical “when not to use” guidance
+## ✨ About The Project
 
-🏷 Organized categories for fast filtering
+Git Flow Studio is an interactive Git documentation platform built to provide:
 
-⚡ Instant search functionality
+- 📘 Clear command explanations
+- 🔎 Real-world usage examples
+- 🧠 Practical "when not to use" guidance
+- 🏷 Organized categories for fast filtering
+- ⚡ Instant search
 
-Designed to be both a learning tool and a professional day-to-day reference.
+Designed to be both a learning tool and a day-to-day reference.
 
-🖥️ Features
+## 🖥️ Features
 
-Organized by categories (Basics, Branching, Remote, Info, Undoing)
+- Organized by categories (Basics, Branching, Remote, Info, Undoing)
+- Advanced commands included (rebase, bisect, worktree, submodule, etc.)
+- Syntax + examples + variations
+- Related commands cross-linking
+- Fast search dialog
 
-Advanced commands included (rebase, bisect, worktree, submodule, etc.)
+## 🛠 Tech Stack
 
-Syntax + examples + variations
+| Technology | Purpose |
+|---|---|
+| React | UI rendering |
+| TypeScript | Type safety |
+| Vite | Build tool |
+| Tailwind CSS | Styling |
+| shadcn/ui (Radix UI) | Accessible UI components |
+| Vitest | Unit tests |
+| Playwright | End-to-end tests |
 
-Related commands cross-linking
+## 📦 Installation
 
-Clean UI
-
-Fast search dialog
-
-🛠 Tech Stack
-Technology	Purpose
-React	UI rendering
-TypeScript	Type safety
-Vite	Build tool
-TailwindCSS	Styling
-Component Architecture	Scalability
-📦 Installation
-Clone the repository
+```bash
 git clone https://github.com/Jerezincoc/git-flow-studio.git
 cd git-flow-studio
-Install dependencies
 npm install
-Run development server
 npm run dev
+```
 
-Open in browser:
+Open http://localhost:5173 in your browser.
 
-http://localhost:5173
-🏗 Production Build
+### Production build
+
+```bash
 npm run build
 npm run preview
-📁 Project Structure
+```
+
+### Tests
+
+```bash
+npm test          # unit tests (Vitest)
+npm run test:e2e  # end-to-end tests (Playwright)
+```
+
+## 📁 Project Structure
+
+```text
 src/
- ├── components/       # Reusable UI components
- ├── data/             # Git commands source file
- ├── pages/            # Main application pages
- ├── App.tsx
- └── main.tsx
-➕ Adding New Commands
+├── components/   # Reusable UI components
+├── data/         # Git commands source file
+├── pages/        # Main application pages
+├── App.tsx
+└── main.tsx
+```
 
-All commands are defined in:
+## ➕ Adding New Commands
 
-src/data/commands.ts
+All commands are defined in `src/data/commands.ts`. Add a new object to the `commands` array:
 
-Simply add a new object inside the commands array:
-
+```ts
 {
   id: "example",
   name: "git example",
@@ -79,36 +97,23 @@ Simply add a new object inside the commands array:
   whenNotToUse: [],
   relatedCommands: []
 }
-🎯 Vision
+```
 
-The goal is to evolve Git Flow Studio into:
+## 🎯 Vision
 
-A complete Git reference hub
+Evolve Git Flow Studio into a complete Git reference hub: a learning companion for developers, a fast lookup tool for professionals and a structured Git knowledge base.
 
-A learning companion for developers
+## 🚀 Future Improvements
 
-A fast lookup tool for professionals
+- Multi-tag system
+- Difficulty levels (Beginner / Intermediate / Advanced)
+- Command comparison mode
+- Internationalization (EN / PT)
 
-A structured Git knowledge base
-
-🚀 Future Improvements
-
-Multi-tag system
-
-Difficulty levels (Beginner / Intermediate / Advanced)
-
-Command comparison mode
-
-Deployment pipeline
-
-Internationalization (EN / PT)
-
-📜 License
+## 📜 License
 
 MIT License — free to use, modify and distribute.
 
-👤 Author
+## 👤 Author
 
-Developed by Jerezincoc
-
-If you like the project, consider ⭐ starring the repository.
+Developed by [Jerezincoc](https://github.com/Jerezincoc).
